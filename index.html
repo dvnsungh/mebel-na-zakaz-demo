@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мастерская Дерево и Лофт – мебель на заказ в Казани. Демо-лендинг</title>
+<meta name="description" content="Демо-лендинг мастерской мебели на заказ «Дерево и Лофт», Казань.">
+<style>
+@font-face { font-family: "Serif Demo"; font-weight: 500; font-style: normal; font-display: swap; src: url("assets/fonts/source-serif-4-latin-500.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Serif Demo"; font-weight: 500; font-style: normal; font-display: swap; src: url("assets/fonts/source-serif-4-cyr-500.woff2") format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Serif Demo"; font-weight: 600; font-style: normal; font-display: swap; src: url("assets/fonts/source-serif-4-latin-600.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Serif Demo"; font-weight: 600; font-style: normal; font-display: swap; src: url("assets/fonts/source-serif-4-cyr-600.woff2") format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Plex Demo"; font-weight: 400; font-style: normal; font-display: swap; src: url("assets/fonts/ibm-plex-sans-latin-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Plex Demo"; font-weight: 400; font-style: normal; font-display: swap; src: url("assets/fonts/ibm-plex-sans-cyr-400.woff2") format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Plex Demo"; font-weight: 500; font-style: normal; font-display: swap; src: url("assets/fonts/ibm-plex-sans-latin-500.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Plex Demo"; font-weight: 500; font-style: normal; font-display: swap; src: url("assets/fonts/ibm-plex-sans-cyr-500.woff2") format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+
+:root {
+  --oak: #5b4130;
+  --graphite: #2b2a28;
+  --copper: #9c5530;
+  --cream: #f4f0eb;
+  --sand: #e9e2d9;
+  --ash: #6e655b;
+  --rule: rgba(43, 42, 40, 0.18);
+  --wrap: 1200px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --serif: "Serif Demo", Georgia, "Times New Roman", serif;
+  --sans: "Plex Demo", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--graphite);
+  background: var(--cream);
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--copper); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--oak); margin: 0; line-height: 1.12; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.4rem, 1.5rem + 3.2vw, 4rem); font-weight: 600; color: var(--graphite); }
+h2 { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.7rem); }
+h3 { font-size: 1.35rem; }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+
+/* section backgrounds: the drift attribute is the source of truth */
+[data-v-drift="#f4f0eb"] { background: #f4f0eb; }
+[data-v-drift="#e9e2d9"] { background: #e9e2d9; }
+
+.wrap { width: min(100% - 2 * var(--gutter), var(--wrap)); margin-inline: auto; }
+section { padding: clamp(64px, 9vw, 112px) 0; }
+
+/* header */
+/* sticky header: stays in flow (no overlap), anchors get scroll-margin below */
+.site-head { position: sticky; top: 0; z-index: 50; background: rgb(223 213 200 / .92); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid var(--rule); }
+section[id] { scroll-margin-top: 104px; }
+.site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px 0; }
+.logo { font-family: var(--serif); font-weight: 600; color: var(--oak); text-decoration: none; font-size: 1.15rem; line-height: 1.15; }
+.logo small { display: block; font-family: var(--sans); font-weight: 400; font-size: 0.8125rem; color: var(--ash); }
+.nav { display: flex; align-items: center; gap: 28px; }
+.nav a { color: var(--graphite); text-decoration: none; font-size: 0.95rem; }
+.nav a:hover { color: var(--copper); }
+.nav .cta-small { color: var(--copper); font-weight: 500; white-space: nowrap; }
+
+/* buttons */
+.btn {
+  display: inline-block; padding: 15px 28px; border: 0; border-radius: 0;
+  background: var(--copper); color: #fff; font: 500 1rem/1 var(--sans);
+  text-decoration: none; cursor: pointer; transition: background-color .2s ease;
+}
+.btn:hover { background: #7f4224; }
+
+/* hero: centered text block at the top, photo full width below it */
+.hero { padding: 0; background: var(--cream); }
+.hero-text { text-align: center; padding: clamp(56px, 7vw, 96px) var(--gutter) clamp(40px, 5vw, 64px); }
+.hero-text h1 { max-width: 14em; margin-inline: auto; }
+.hero-text .lead { margin: 24px auto 0; font-size: 1.125rem; color: var(--ash); max-width: 32em; }
+.hero-text .btn { margin-top: 36px; }
+.hero-note { margin-top: 14px; font-size: 0.875rem; color: var(--ash); }
+.hero-media { margin: 0; }
+.hero-media img { width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; object-position: 60% 50%; }
+.hero-media img { animation: rise .9s ease-out both; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* advantages: plain list with rules, not cards */
+.adv-list { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; }
+.adv-list li { border-top: 1px solid var(--rule); padding: 24px 0 32px; }
+.adv-list h3 { margin-bottom: 8px; }
+.adv-list p { color: var(--ash); max-width: 30em; }
+/* section heading block: centered, at the top of each section */
+.sec-head { max-width: 40em; margin-inline: auto; text-align: center; }
+.intro { max-width: 36em; color: var(--ash); margin: 16px auto 0; }
+
+/* services: price list */
+.price { list-style: none; padding: 0; margin: 40px 0 0; }
+.price li { display: grid; grid-template-columns: minmax(180px, 1fr) 2fr auto; gap: 24px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--rule); }
+.price li:last-child { border-bottom: 1px solid var(--rule); }
+.price h3 { font-size: 1.25rem; }
+.price p { color: var(--ash); font-size: 0.975rem; }
+.price .from { font-family: var(--serif); font-weight: 500; color: var(--oak); white-space: nowrap; font-size: 1.1rem; }
+.note-small { margin-top: 16px; font-size: 0.875rem; color: var(--ash); }
+
+/* steps */
+.steps { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.steps li { border-left: 2px solid var(--oak); padding-left: 20px; }
+.steps h3 { margin-bottom: 8px; font-size: 1.2rem; }
+.steps p { color: var(--ash); font-size: 0.975rem; }
+
+/* gallery: asymmetric 12-column placement, captions are facts */
+.works { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 56px; margin-top: 48px; align-items: start; }
+.work { margin: 0; }
+.work img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.work figcaption { margin-top: 14px; font-size: 0.95rem; color: var(--ash); max-width: 32em; }
+.gal-note { margin-top: 40px; font-size: 0.875rem; color: var(--ash); }
+
+/* faq */
+.faq { margin: 40px auto 0; max-width: 46em; }
+.faq details { border-top: 1px solid var(--rule); }
+.faq details:last-child { border-bottom: 1px solid var(--rule); }
+.faq summary { cursor: pointer; list-style: none; padding: 20px 40px 20px 0; position: relative; font-family: var(--serif); font-weight: 500; font-size: 1.2rem; color: var(--oak); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 14px; font-family: var(--sans); font-size: 1.5rem; color: var(--copper); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { padding: 0 40px 24px 0; color: var(--ash); }
+
+/* reviews: three white cards, one column on mobile */
+.review { margin: 0; background: #fff; padding: 32px 28px 28px; display: flex; flex-direction: column; gap: 24px; box-shadow: 0 1px 2px rgba(43, 42, 40, 0.06), 0 10px 28px rgba(43, 42, 40, 0.07); }
+.review blockquote { margin: 0; }
+.review blockquote p { font-family: var(--serif); font-weight: 500; font-size: 1.15rem; line-height: 1.5; color: var(--graphite); }
+.review figcaption { margin-top: auto; font-size: 0.95rem; color: var(--ash); }
+.review figcaption strong { display: block; font-weight: 500; color: var(--oak); }
+.review figcaption span { display: block; }
+
+/* contact form */
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; max-width: 640px; margin: 40px auto 0; }
+.field { display: flex; flex-direction: column; gap: 8px; }
+.field label { font-size: 0.9rem; color: var(--ash); }
+.field input { font: 400 1rem var(--sans); padding: 14px 14px; border: 1px solid #b9b0a4; background: #fff; border-radius: 0; color: var(--graphite); }
+.field input:focus { border-color: var(--copper); outline: 2px solid var(--copper); outline-offset: 0; }
+.form .btn { grid-column: 1 / -1; justify-self: start; }
+.form-status { grid-column: 1 / -1; min-height: 1.6em; color: var(--oak); font-weight: 500; }
+
+/* footer */
+
+/* tablet and narrow */
+@media (max-width: 960px) {
+  .hero-media img { aspect-ratio: 4 / 3; }
+  .steps { grid-template-columns: 1fr 1fr; row-gap: 40px; }
+  .price li { grid-template-columns: 1fr; gap: 6px; }
+  .price .from { justify-self: start; }
+}
+@media (max-width: 760px) {
+  .nav a:not(.cta-small) { display: none; }
+  .logo small { display: none; }
+  .adv-list { grid-template-columns: 1fr; row-gap: 0; }
+  .works { display: flex; flex-direction: column; row-gap: 48px; }
+  .work { margin: 0 !important; }
+  .work img { aspect-ratio: 4 / 5; }
+  .form { grid-template-columns: 1fr; }
+}
+@media (max-width: 390px) {
+  .steps { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+  /* согласие на обработку ПД: чек-бокс под кнопкой, кнопка неактивна без отметки */
+  label.consent { display: flex; align-items: flex-start; gap: 12px; grid-column: 1 / -1; width: 100%; font-family: inherit; font-size: 14px; font-weight: 400; line-height: 1.5; color: inherit; text-align: left; cursor: pointer; }
+  label.consent input { flex: none; width: 18px; height: 18px; margin: 3px 0 0; cursor: pointer; }
+  label.consent a { text-decoration: underline; color: inherit; }
+  button[type="submit"]:disabled { opacity: .45; cursor: not-allowed; }
+/* футер: как в fitness-klub_demo, цвета и шрифты этого сайта */
+.site-footer{border-top:1px solid var(--rule);padding:56px 0 48px;color:var(--ash);font-size:15px;font-family:var(--sans)}
+.site-footer .footer-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:start}
+.site-footer .footer-logo{font-family:var(--serif);color:var(--graphite);font-size:26px;line-height:1.2;text-decoration:none;display:inline-block}
+.site-footer .footer-logo b{color:var(--copper);font-weight:inherit}
+.site-footer .footer-meta{display:grid;gap:6px;margin-top:14px}
+.site-footer .footer-meta p{margin:0}
+.site-footer .footer-links{display:flex;flex-wrap:wrap;gap:24px}
+.site-footer .footer-links a{color:var(--graphite);text-decoration:none}
+.site-footer .footer-links a:hover{text-decoration:underline}
+@media (max-width:860px){.site-footer .footer-inner{grid-template-columns:1fr}}
+/* ссылка политики ПД – отдельной строкой под навигацией подвала */
+.footer-side{display:grid;gap:14px;justify-items:end}
+.site-footer .footer-side{display:grid;gap:14px;justify-items:end}
+.footer-policy{color:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.footer-policy:hover{text-decoration:none}
+@media (max-width:860px){.footer-side,.site-footer .footer-side{justify-items:start}}
+/* отзывы: карусель как в manicure_demo – лента на scroll-snap, кнопки листают на ширину карточки */
+.reviews__wrap{position:relative}
+.reviews__track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:4px 2px 8px}
+.reviews__track::-webkit-scrollbar{display:none}
+.reviews__track>*{flex:0 0 min(400px,82vw);scroll-snap-align:start;min-width:0}
+@media (min-width:900px){.reviews__track>*{flex-basis:calc((100% - 48px) / 3);max-width:400px}}
+.reviews__nav{display:flex;justify-content:center;gap:12px;margin-top:24px}
+.reviews__nav button{width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid rgba(0,0,0,.18);background:#fff;color:inherit;font-size:1.1rem;line-height:1;cursor:pointer;display:grid;place-items:center}
+.reviews__nav button:disabled{opacity:.35;cursor:default}
+
+/* подвал: фон как у верхнего меню */
+.site-footer{background:rgb(223 213 200 / .92)}
+/* политика обработки персональных данных и ссылки в форме: цвет Windows #0066CC, без подчёркивания */
+.site-footer .footer-policy,.site-footer .footer-policy:hover,.site-footer .footer-policy:focus,form a,form a:hover,form a:focus{color:#0066CC !important;text-decoration:none !important}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#top">Дерево и Лофт<small>мастерская мебели на заказ</small></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#steps">Этапы</a>
+      <a href="#works">Работы</a>
+      <a href="#faq">Вопросы</a>
+      <a class="cta-small" href="#zayavka">Рассчитать стоимость</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" data-v-drift="#f4f0eb">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1>Мебель из дерева на заказ для квартир, замер бесплатно</h1>
+      <p class="lead">Кухни, шкафы и прихожие по вашим размерам в Казани. Приедем на замер, нарисуем 3D-проект и назовём цену до начала производства.</p>
+      <a class="btn" href="#zayavka">Рассчитать стоимость</a>
+      <p class="hero-note">Демо-версия сайта, данные условные.</p>
+    </div>
+    <figure class="hero-media">
+      <img src="assets/img/hero-kitchen.png" width="2752" height="1536" alt="Светлая кухня из дуба с ровными фасадами без ручек и встроенной техникой под фасадами">
+    </figure>
+  </div>
+</section>
+
+<section id="advantages" data-v-drift="#e9e2d9">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Что важно до заказа</h2>
+      <p class="intro">Мы берём на себя то, что обычно тянется неделями: от замера до монтажа вы ведёте один договор.</p>
+    </div>
+    <ul class="adv-list">
+      <li>
+        <h3>Замер и 3D-проект бесплатно</h3>
+        <p>Выезжаем в удобное время, после замера показываем проект с фасадами и наполнением.</p>
+      </li>
+      <li>
+        <h3>Фурнитура и материалы с маркой в смете</h3>
+        <p>В смете указаны бренд и модель петель, направляющих и столешницы. Замены без вашего согласия не делаем.</p>
+      </li>
+      <li>
+        <h3>Сроки от 3 недель в договоре</h3>
+        <p>Дата производства и монтажа фиксируется в договоре. Если сдвигаем её, сообщаем заранее и письменно.</p>
+      </li>
+      <li>
+        <h3>Гарантия на фурнитуру и монтаж</h3>
+        <p>Гарантийные условия прописаны в договоре: что покрываем, на какой срок и как обращаться.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="services" data-v-drift="#f4f0eb">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Что мы делаем</h2>
+      <p class="intro">Стоимость зависит от размеров, материалов и фурнитуры. Ниже минимальные цены по типам мебели.</p>
+    </div>
+    <ul class="price">
+      <li>
+        <h3>Кухни</h3>
+        <p>Прямые, угловые и островные гарнитуры, фасады из массива или шпона, встроенная техника.</p>
+        <span class="from">от 180&nbsp;000 ₽</span>
+      </li>
+      <li>
+        <h3>Гардеробные и шкафы-купе</h3>
+        <p>Раздвижные двери, внутреннее наполнение под одежду, обувь и бельё.</p>
+        <span class="from">от 95&nbsp;000 ₽</span>
+      </li>
+      <li>
+        <h3>Прихожие</h3>
+        <p>Ниши с банкеткой, вешалки, обувные модули, зеркальные и открытые секции.</p>
+        <span class="from">от 70&nbsp;000 ₽</span>
+      </li>
+      <li>
+        <h3>Детская</h3>
+        <p>Кровати-чердаки, письменные зоны и системы хранения из безопасных материалов.</p>
+        <span class="from">от 110&nbsp;000 ₽</span>
+      </li>
+      <li>
+        <h3>Офисная мебель</h3>
+        <p>Столы, стеллажи и шкафы для переговорных и рабочих мест.</p>
+        <span class="from">от 85&nbsp;000 ₽</span>
+      </li>
+      <li>
+        <h3>Мебель для ванной</h3>
+        <p>Тумбы под раковину, влагостойкие фасады и подвесные пеналы.</p>
+        <span class="from">от 45&nbsp;000 ₽</span>
+      </li>
+      <li>
+        <h3>Нестандартные вещи</h3>
+        <p>Столы, полки и ниши под нестандартные проёмы, скосы и ограниченный размер помещения.</p>
+        <span class="from">от 30&nbsp;000 ₽</span>
+      </li>
+    </ul>
+    <p class="note-small">Цены демонстрационные, для сайта-макета. Итог считается по смете после замера.</p>
+  </div>
+</section>
+
+<section id="steps" data-v-drift="#e9e2d9">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Как проходит заказ</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>Замер</h3>
+        <p>Приезжаем, снимаем размеры, узнаём про коммуникации, технику и сценарий использования.</p>
+      </li>
+      <li>
+        <h3>Эскиз и 3D</h3>
+        <p>Рисуем проект, вы видите фасады, наполнение и цвет до того, как что-то распилено.</p>
+      </li>
+      <li>
+        <h3>Смета и договор</h3>
+        <p>Фиксируем материалы, сроки, оплату и гарантию в одном документе.</p>
+      </li>
+      <li>
+        <h3>Производство и монтаж</h3>
+        <p>Собираем в своём цехе, привозим и монтируем. Перед сдачей проверяем всё вместе с вами.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="works" data-v-drift="#f4f0eb">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Работы</h2>
+      <p class="intro">Примеры наших типовых решений. Фото демонстрационные.</p>
+    </div>
+    <div class="works">
+      <figure class="work">
+        <img src="assets/img/work-wardrobe.png" width="928" height="1152" loading="lazy" alt="Шкаф-купе с раздвижными дверями из тонированного дуба и графитовым профилем">
+        <figcaption>Шкаф-купе с раздвижными дверями в тёмном шпоне, графитовый профиль, открытые полки и штанги внутри.</figcaption>
+      </figure>
+      <figure class="work">
+        <img src="assets/img/work-hallway.png" width="928" height="1152" loading="lazy" alt="Прихожая из ореха с нишей, банкеткой и вешалкой">
+        <figcaption>Прихожая с нишей: банкетка, обувной модуль и вешалка на одной стене.</figcaption>
+      </figure>
+      <figure class="work">
+        <img src="assets/img/work-kids.png" width="928" height="1152" loading="lazy" alt="Детская мебель из берёзовой фанеры: кровать-чердак с лестницей и письменным столом">
+        <figcaption>Детская: кровать-чердак с лестницей из выдвижных ящиков и письменная зона под ней.</figcaption>
+      </figure>
+      <figure class="work">
+        <img src="assets/img/work-kitchen-detail.png" width="896" height="1200" loading="lazy" alt="Крупный план фасадов из ореха с тонким швом и светлой столешницей">
+        <figcaption>Фасады крупным планом: ровный тонкий шов между панелями и фрезерованная кромка без ручек.</figcaption>
+      </figure>
+      <figure class="work">
+        <img src="assets/img/workshop.png" width="896" height="1200" loading="lazy" alt="Столярный цех: заготовки из дуба и ореха на стеллаже и верстак с инструментом">
+        <figcaption>Цех: заготовки лежат на стеллаже по породам, рядом верстак и круглопильный станок.</figcaption>
+      </figure>
+      <figure class="work">
+        <img src="assets/img/work-living-wall.png" width="928" height="1152" loading="lazy" alt="Встроенная стенка из светлого дуба с открытыми полками и подсветкой в гостиной">
+        <figcaption>Встроенная стенка из светлого дуба: открытые полки с подсветкой и закрытые модули без ручек.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-v-drift="#e9e2d9">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Частые вопросы</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Нужно ли присутствовать на замере?</summary>
+        <p>Нет, но желательно. Так проще сразу обсудить розетки, выключатели, открывание дверей и высоту столешницы.</p>
+      </details>
+      <details>
+        <summary>Можно ли заказать мебель без 3D-проекта?</summary>
+        <p>Можно, но тогда стоимость считается по эскизу, а не по проекту. Мы не рекомендуем начинать производство без визуализации.</p>
+      </details>
+      <details>
+        <summary>Какие материалы вы используете?</summary>
+        <p>Массив и шпон дуба, ореха и берёзы, ЛДСП и МДФ с кромкой ПВХ, столешницы из кварца и камня. Конкретные марки и толщины указываются в смете.</p>
+      </details>
+      <details>
+        <summary>Что входит в гарантию?</summary>
+        <p>Фурнитура, направляющие, петли и монтаж. Условия, срок и порядок обращения записываются в договор.</p>
+      </details>
+      <details>
+        <summary>Как происходит оплата?</summary>
+        <p>Предоплата при подписании договора, остаток после монтажа. Схема оплаты фиксируется в смете до начала работ.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-v-drift="#f4f0eb">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Что говорят клиенты</h2>
+    </div>
+    <div class="reviews__wrap">
+      <div class="reviews__track" id="rev-track" tabindex="0" aria-label="Карусель отзывов">
+      <figure class="review">
+        <blockquote><p>Заказывали кухню из дуба. Замер приехал вовремя, проект показали за неделю, и цена в договоре совпала со сметой.</p></blockquote>
+        <figcaption><strong>Ольга М., Казань</strong><span>Кухня из дуба, прямой гарнитур</span></figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote><p>В прихожей раньше был хаос. Теперь есть ниша, банкетка и вешалка, всё под размер коридора. Монтаж сделали за один день.</p></blockquote>
+        <figcaption><strong>Андрей К., Казань</strong><span>Прихожая с нишей и обувным модулем</span></figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote><p>Гардеробную делали под наш шкаф и обувь. Подсказали, как распределить штанги и полки, и ничего лишнего не пришлось докупать.</p></blockquote>
+        <figcaption><strong>Елена С., Казань</strong><span>Гардеробная со шкафами-купе</span></figcaption>
+      </figure>
+    </div>
+      <div class="reviews__nav">
+        <button type="button" id="rev-prev" aria-label="Предыдущий отзыв">&#8592;</button>
+        <button type="button" id="rev-next" aria-label="Следующий отзыв">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="zayavka" data-v-drift="#e9e2d9">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Оставьте заявку</h2>
+      <p class="intro">Оставьте имя и телефон. Перезвоним, уточним задачу и договоримся о замере.</p>
+    </div>
+    <form class="form" id="lead-form" novalidate>
+      <div class="field">
+        <label for="name">Имя</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="phone">Телефон</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7" required>
+      </div>
+      <!-- Согласие на обработку ПД: ссылки-заглушки href="#", подставить реальные документы -->
+      <label class="consent">
+        <input type="checkbox" id="consent-pd" name="consent">
+        <span>Нажимая на кнопку, я подтверждаю, что согласен на <a href="#">обработку моих персональных данных</a> в соответствии с <a href="#">Политикой конфиденциальности</a>.</span>
+      </label>
+            <button class="btn" type="submit" disabled>Отправить заявку</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<section class="foot-wrap" data-v-drift="#f4f0eb">
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="footer-logo" href="#top"><b>Дерево</b> и Лофт</a>
+        <div class="footer-meta">
+          <p>Кухни, шкафы, прихожие и детская по размерам вашего помещения.</p>
+          <p>Телефон: +7 (900) 000-00-00 (демо-номер)</p>
+          <p>Казань, демо-адрес мастерской</p>
+          <p>Демо-лендинг. Мастерская и все данные вымышленные, фото созданы для демонстрации. © 2026</p>
+        </div>
+      </div>
+      <div class="footer-side">
+        <nav class="footer-links" aria-label="Разделы сайта">
+        <a href="#services">Услуги</a>
+        <a href="#steps">Этапы</a>
+        <a href="#works">Работы</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#zayavka">Заявка</a>
+      </nav>
+        <a class="footer-policy" href="#">Политика обработки персональных данных</a>
+      </div>
+    </div>
+  </footer>
+</section>
+
+<script>
+(function () {
+  var cb = document.getElementById('consent-pd');
+  if (!cb) return;
+  var form = cb.form;
+  var btn = form.querySelector('button[type="submit"]');
+  function sync() { btn.disabled = !cb.checked; }
+  cb.addEventListener('change', sync);
+  sync();
+  form.addEventListener('submit', function (e) {
+    if (!cb.checked) { e.preventDefault(); e.stopImmediatePropagation(); cb.focus(); }
+  }, true);
+})();
+  (function () {
+    var form = document.getElementById("lead-form");
+    var status = document.getElementById("form-status");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      status.textContent = "Спасибо, перезвоним";
+    });
+  })();
+</script>
+
+<script>
+(function () {
+  var track = document.getElementById('rev-track');
+  if (!track) return;
+  var prev = document.getElementById('rev-prev'), next = document.getElementById('rev-next');
+  function step() { var c = track.children[0]; return c ? c.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : 300; }
+  function update() {
+    prev.disabled = track.scrollLeft < 4;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+  }
+  prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+  next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+  track.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();</script>
+</body>
+</html>
